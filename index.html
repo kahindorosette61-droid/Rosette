@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Rosette</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="container nav-container">
+      <div class="logo">RZ</div>
+      <nav id="nav-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+      <button id="themeToggle">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="container">
+        <h1>Salut — je suis Rosette</h1>
+        <p>Développeuse en apprentissage passionnée par le web moderne. Voici mes projets et comment me contacter.</p>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <div class="container">
+        <h2>À propos</h2>
+        <p>Je crée des projets simples et élégants avec HTML, CSS et JavaScript. J’aime apprendre et construire des
+          interfaces modernes, accessibles et responsives.</p>
+      </div>
+    </section>
+
+    <section id="projets">
+      <div class="container">
+        <h2>Projets</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Mini To-Do</h3>
+            <p>Application de gestion de tâches avec localStorage.</p>
+          </div>
+          <div class="card">
+            <h3>Galerie Photo</h3>
+            <p>Galerie responsive avec tri et animations.</p>
+          </div>
+          <div class="card">
+            <h3>Calculatrice</h3>
+            <p>Petit projet JavaScript simple et utile.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Nom" required>
+          <input type="email" id="email" placeholder="Email" required>
+          <textarea id="message" placeholder="Message" rows="5" required></textarea>
+          <button id="sendBtn" type="submit">Envoyer</button>
+          <div id="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Rosette
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
